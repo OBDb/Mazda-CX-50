@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22DA9D
+test_cases:
+- expected_values:
+    CX50HYBRID_BAT_INTERNAL_RES: 0.00536
+  response: 7E80562DA9D0218
+- expected_values:
+    CX50HYBRID_BAT_INTERNAL_RES: 0.00547
+  response: 7E80562DA9D0223

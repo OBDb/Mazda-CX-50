@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22D988
+test_cases:
+- expected_values:
+    CX50HYBRID_BAT_ACCUMULATED_AMP: 69.395
+  response: 7E80562D9888457
+- expected_values:
+    CX50HYBRID_BAT_ACCUMULATED_AMP: 70
+  response: 7E80562D98884D0

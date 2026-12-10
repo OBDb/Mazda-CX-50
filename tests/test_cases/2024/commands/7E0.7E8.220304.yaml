@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.220304
+test_cases:
+- expected_values:
+    CX50HYBRID_CMD_GEN_V: 13.84651
+  response: 7E8056203046ED6
+- expected_values:
+    CX50HYBRID_CMD_GEN_V: 13.86652
+  response: 7E8056203046EFF
+- expected_values:
+    CX50HYBRID_CMD_GEN_V: 13.86701
+  response: 7E8056203046F00
+- expected_values:
+    CX50HYBRID_CMD_GEN_V: 14.36672
+  response: '7E8056203047300'

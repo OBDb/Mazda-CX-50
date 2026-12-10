@@ -1,0 +1,8 @@
+command_id: 7E1.7E9.22DD01
+test_cases:
+- expected_values:
+    CX50HYBRID_TRANS_ODO: 6552
+  response: 7E90662DD01001998
+- expected_values:
+    CX50HYBRID_TRANS_ODO: 6568
+  response: 7E90662DD010019A8

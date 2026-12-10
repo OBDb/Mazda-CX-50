@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22F44A
+test_cases:
+- expected_values:
+    CX50HYBRID_M3_APP_CAN: 8.62745
+  response: 7E80462F44A16
+- expected_values:
+    CX50HYBRID_M3_APP_CAN: 59.60784
+  response: 7E80462F44A98

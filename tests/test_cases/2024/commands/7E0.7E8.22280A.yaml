@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22280A
+test_cases:
+- expected_values:
+    CX50HYBRID_BRAKE_FLUID_P: 0
+  response: 7E80562280A0000
+- expected_values:
+    CX50HYBRID_BRAKE_FLUID_P: 599.21875
+  response: 7E80562280A02FF
+- expected_values:
+    CX50HYBRID_BRAKE_FLUID_P: 3261.71875
+  response: 7E80562280A104F

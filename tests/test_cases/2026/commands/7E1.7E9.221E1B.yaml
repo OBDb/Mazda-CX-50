@@ -1,0 +1,11 @@
+command_id: 7E1.7E9.221E1B
+test_cases:
+- expected_values:
+    CX50HYBRID_SLAVE_T: 0
+  response: 7E905621E1B0000
+- expected_values:
+    CX50HYBRID_SLAVE_T: 6908
+  response: 7E905621E1B1AFC
+- expected_values:
+    CX50HYBRID_SLAVE_T: 9796
+  response: 7E905621E1B2644

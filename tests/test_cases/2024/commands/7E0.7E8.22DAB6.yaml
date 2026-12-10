@@ -1,0 +1,9 @@
+command_id: 7E0.7E8.22DAB6
+test_cases:
+- expected_values:
+    CX50HYBRID_MIS_AVG_1: 9280
+    CX50HYBRID_MIS_AVG_2: 18
+    CX50HYBRID_MIS_AVG_3: 24604
+  response: |-
+    7E8100A62DAB6244000
+    7E82112601C2C000000

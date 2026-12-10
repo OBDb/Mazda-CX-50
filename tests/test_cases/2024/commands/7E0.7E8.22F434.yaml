@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.22F434
+test_cases:
+- expected_values:
+    CX50HYBRID_AIR_FUEL_RAT: 11.66293
+  response: 7E80762F43465F87E7D
+- expected_values:
+    CX50HYBRID_AIR_FUEL_RAT: 14.49288
+  response: 7E80762F4347EB67FFF
+- expected_values:
+    CX50HYBRID_AIR_FUEL_RAT: 14.52594
+  response: 7E80762F4347F007FF9
+- expected_values:
+    CX50HYBRID_AIR_FUEL_RAT: 14.53085
+  response: 7E80762F4347F0B8000
+- expected_values:
+    CX50HYBRID_AIR_FUEL_RAT: 14.63987
+  response: 7E80762F4347FFF8008
+- expected_values:
+    CX50HYBRID_AIR_FUEL_RAT: 29.2801
+  response: 7E80762F434FFFF826F
+- expected_values:
+    CX50HYBRID_AIR_FUEL_RAT: 29.2801
+  response: 7E80762F434FFFF8407
