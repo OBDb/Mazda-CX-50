@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22F442
+test_cases:
+- expected_values:
+    CX50HYBRID_BAT_V_7E0: 12.509
+  response: 7E80562F44230DD
+- expected_values:
+    CX50HYBRID_BAT_V_7E0: 14.335
+  response: 7E80562F44237FF
+- expected_values:
+    CX50HYBRID_BAT_V_7E0: 14.338
+  response: 7E80562F4423802

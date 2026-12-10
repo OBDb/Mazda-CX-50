@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22F411
+test_cases:
+- expected_values:
+    CX50HYBRID_INT_SHUTTER_VLV_POS: 10.58824
+  response: 7E80462F4111B
+- expected_values:
+    CX50HYBRID_INT_SHUTTER_VLV_POS: 69.41176
+  response: 7E80462F411B1

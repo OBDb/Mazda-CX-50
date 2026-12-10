@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.224029
+test_cases:
+- expected_values:
+    CX50HYBRID_BAT_FLUID_T: 18
+  response: 7E8046240293A
+- expected_values:
+    CX50HYBRID_BAT_FLUID_T: 19
+  response: 7E8046240293B
+- expected_values:
+    CX50HYBRID_BAT_FLUID_T: 25
+  response: '7E80462402941'
+- expected_values:
+    CX50HYBRID_BAT_FLUID_T: 28
+  response: '7E80462402944'
+- expected_values:
+    CX50HYBRID_BAT_FLUID_T: 29
+  response: '7E80462402945'
