@@ -4,11 +4,11 @@ test_cases:
     CX50_EOT: 25.22
   response: 7E805621310197A
 - expected_values:
+    CX50_EOT: 36.79
+  response: 7E8056213101DFF
+- expected_values:
     CX50_EOT: 44.48
   response: '7E8056213102100'
-- expected_values:
-    CX50_EOT: 62.39
-  response: 7E80562131027FF
 - expected_values:
     CX50_EOT: 121.52
   response: 7E8056213103F18

@@ -4,5 +4,5 @@ test_cases:
     CX50HYBRID_M3_APP_CAN: 7.84314
   response: 7E80462F44A14
 - expected_values:
-    CX50HYBRID_M3_APP_CAN: 20.39216
-  response: 7E80462F44A34
+    CX50HYBRID_M3_APP_CAN: 20.78431
+  response: 7E80462F44A35
