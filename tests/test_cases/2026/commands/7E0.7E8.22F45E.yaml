@@ -4,5 +4,8 @@ test_cases:
     CX50HYBRID_ENG_FUEL_RATE: 0
   response: 7E80562F45E0000
 - expected_values:
-    CX50HYBRID_ENG_FUEL_RATE: 10.7
-  response: 7E80562F45E00D6
+    CX50HYBRID_ENG_FUEL_RATE: 12.2
+  response: 7E80562F45E00F4
+- expected_values:
+    CX50HYBRID_ENG_FUEL_RATE: 15.3
+  response: 7E80562F45E0132

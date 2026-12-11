@@ -17,4 +17,4 @@ test_cases:
   response: 7E80762F434FFFF8262
 - expected_values:
     CX50HYBRID_AIR_FUEL_RAT: 29.2801
-  response: 7E80762F434FFFF8305
+  response: 7E80762F434FFFF840A

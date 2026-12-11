@@ -4,5 +4,5 @@ test_cases:
     CX50HYBRID_M3_APP_ECM: 15.29412
   response: 7E80462F44927
 - expected_values:
-    CX50HYBRID_M3_APP_ECM: 40.39216
-  response: 7E80462F44967
+    CX50HYBRID_M3_APP_ECM: 45.09804
+  response: 7E80462F44973

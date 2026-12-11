@@ -4,5 +4,5 @@ test_cases:
     CX50HYBRID_CYL_HEAD_T_7E0_2: 40
   response: 7E80462F40550
 - expected_values:
-    CX50HYBRID_CYL_HEAD_T_7E0_2: 82
-  response: 7E80462F4057A
+    CX50HYBRID_CYL_HEAD_T_7E0_2: 83
+  response: 7E80462F4057B
