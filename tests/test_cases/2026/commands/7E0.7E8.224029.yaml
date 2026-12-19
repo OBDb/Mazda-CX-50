@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     CX50HYBRID_BAT_FLUID_T: 11
   response: '7E80462402933'
+- expected_values:
+    CX50HYBRID_BAT_FLUID_T: 12
+  response: '7E80462402934'
+- expected_values:
+    CX50HYBRID_BAT_FLUID_T: 13
+  response: '7E80462402935'
