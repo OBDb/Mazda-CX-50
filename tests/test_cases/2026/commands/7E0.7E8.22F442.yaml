@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     CX50HYBRID_BAT_V_7E0: 13.819
   response: 7E80562F44235FB
+- expected_values:
+    CX50HYBRID_BAT_V_7E0: 14.131
+  response: 7E80562F4423733

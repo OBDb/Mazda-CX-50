@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     CX50HYBRID_CMD_GEN_V: 13.8675
   response: 7E8056203046F01
+- expected_values:
+    CX50HYBRID_CMD_GEN_V: 14.1681
+  response: '7E8056203047169'
