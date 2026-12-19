@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.224028
+test_cases:
+- expected_values:
+    CX50HYBRID_BAT_ESTIMATED_ST_CHG: 76
+  response: 7E8046240284C
+- expected_values:
+    CX50HYBRID_BAT_ESTIMATED_ST_CHG: 77
+  response: 7E8046240284D

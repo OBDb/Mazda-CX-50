@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.22F423
 test_cases:
 - expected_values:
-    CX50HYBRID_FUEL_P: 88500
-  response: 7E80562F4230375
+    CX50HYBRID_FUEL_P: 34700
+  response: 7E80562F423015B
 - expected_values:
     CX50HYBRID_FUEL_P: 102300
   response: 7E80562F42303FF

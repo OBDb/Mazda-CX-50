@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.220522
+test_cases:
+- expected_values:
+    CX50_FUEL_T: 8
+  response: '7E80462052230'
+- expected_values:
+    CX50_FUEL_T: 9
+  response: '7E80462052231'
+- expected_values:
+    CX50_FUEL_T: 10
+  response: '7E80462052232'
+- expected_values:
+    CX50_FUEL_T: 11
+  response: '7E80462052233'
+- expected_values:
+    CX50_FUEL_T: 12
+  response: '7E80462052234'
