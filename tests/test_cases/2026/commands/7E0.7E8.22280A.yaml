@@ -18,3 +18,9 @@ test_cases:
 - expected_values:
     CX50HYBRID_BRAKE_FLUID_P: 1008.59375
   response: 7E80562280A050B
+- expected_values:
+    CX50HYBRID_BRAKE_FLUID_P: 1085.9375
+  response: 7E80562280A056E
+- expected_values:
+    CX50HYBRID_BRAKE_FLUID_P: 1290.625
+  response: 7E80562280A0674

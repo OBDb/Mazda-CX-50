@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     CX50HYBRID_BAT_INTERNAL_RES: 0.00422
   response: 7E80562DA9D01A6
+- expected_values:
+    CX50HYBRID_BAT_INTERNAL_RES: 0.00436
+  response: 7E80562DA9D01B4
